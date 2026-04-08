@@ -1,0 +1,2 @@
+HF_API_KEY = "PASTE_YOUR_HUGGING_FACE_API_KEY_HERE"
+HF_MODEL = "google/flan-t5-large"
